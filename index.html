@@ -259,7 +259,18 @@
           </ol>
         </div>
         <div class="list-wrapper">
-          <button type="button" class="reveal-list">Remove Unwanted Code</button>
+          <button type="button" class="reveal-list">Remove Unstaged Changes</button>
+          <ol class="remove-unstaged hide list">
+            <li class="git-list-item unstruck">git stash</li>
+            <li class="git-list-item unstruck">git stash drop</li>
+            <li class="git-list-item unstruck">To view git stash:</li>
+            <ul>
+              <li class="git-list-item unstruck">git stash list</li>
+            </ul>
+          </ol>
+        </div>
+        <div class="list-wrapper">
+          <button type="button" class="reveal-list">Remove Committed Code</button>
           <ol class="unwanted-code hide list">
             <li class="git-list-item unstruck">If you're working on a topic branch, you can add and commit the changes,
               switch to the main branch without merging, and then delete the topic branch. 😄</li>
