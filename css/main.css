@@ -154,10 +154,12 @@ a {
   color: var(--text-color);
   font-size: 1.25rem;
   line-height: 2;
+  text-decoration: none;
 }
 
 a:hover {
   color: var(--accent-color);
+  text-decoration: underline;
 }
 
 button {
@@ -177,6 +179,7 @@ button:hover {
   cursor: pointer;
   border: 2px solid var(--hover-color);
   transition: 0.3s;
+  text-decoration: underline;
 }
 
 h1 {
@@ -432,11 +435,11 @@ footer p {
   }
 
   a[href]::after {
-    content: " ("attr(href) ")";
+    content: " (" attr(href) ")";
   }
 
   abbr[title]::after {
-    content: " ("attr(title) ")";
+    content: " (" attr(title) ")";
   }
 
   /*

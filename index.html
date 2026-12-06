@@ -103,7 +103,7 @@
         <div class="list-wrapper">
           <button type="button" class="reveal-list">Creating a Topic Branch</button>
           <ol class="create-topic-branch hide list">
-            <li class="git-list-item unstruck">Add and commit all changes before switching branches</li>
+            <li class="git-list-item unstruck">Add and commit all changes before switching branches.</li>
             <ul>
               <li class="git-list-item unstruck">git add -A</li>
               <li class="git-list-item unstruck">git commit -m "<i>My Message</i>"</li>
@@ -114,7 +114,7 @@
         <div class="list-wrapper">
           <button type="button" class="reveal-list">Merge Topic Branch into Main Branch</button>
           <ol class="merge-topic-branch hide list">
-            <li class="git-list-item unstruck">Add and commit all changes before switching branches</li>
+            <li class="git-list-item unstruck">Add and commit all changes before switching branches.</li>
             <ul>
               <li class="git-list-item unstruck">git add -A</li>
               <li class="git-list-item unstruck">git commit -m "<i>My Message</i>"</li>
@@ -259,35 +259,6 @@
           </ol>
         </div>
         <div class="list-wrapper">
-          <button type="button" class="reveal-list">Remove Unstaged Changes</button>
-          <ol class="remove-unstaged hide list">
-            <li class="git-list-item unstruck">git stash</li>
-            <li class="git-list-item unstruck">git stash drop</li>
-            <li class="git-list-item unstruck">To view git stash:</li>
-            <ul>
-              <li class="git-list-item unstruck">git stash list</li>
-            </ul>
-          </ol>
-        </div>
-        <div class="list-wrapper">
-          <button type="button" class="reveal-list">Remove Committed Code</button>
-          <ol class="unwanted-code hide list">
-            <li class="git-list-item unstruck">If you're working on a topic branch, you can add and commit the changes,
-              switch to the main branch without merging, and then delete the topic branch. 😄</li>
-            <li class="git-list-item unstruck">If you need to remove one or more commits, you can use git reset. Start
-              by listing the commits so you can see the commit hash. Then reset the Head to the last commit you want to
-              keep</li>
-            <ul>
-              <li class="git-list-item unstruck">git log -3</li>
-              <li class="git-list-item unstruck">git reset --hard <i>commit hash you want to keep</i></li>
-              <li class="git-list-item unstruck">git push origin <i>my-branch-name</i> --force</li>
-              <li class="git-list-item unstruck">Be very careful with git reset and git push --force. These commands
-                will permanently remove code from the
-                branch history. 😰 For safety, consider creating a backup branch before using these commands.</li>
-            </ul>
-          </ol>
-        </div>
-        <div class="list-wrapper">
           <button type="button" class="reveal-list">Stash Code</button>
           <ol class="stash-code hide list">
             <li class="git-list-item unstruck">There are times you want to save your work without committing it.
@@ -299,6 +270,76 @@
               list.</li>
             <ul>
               <li class="git-list-item unstruck">git stash branch <i>my-new-branch-name</i></li>
+            </ul>
+            <li class="git-list-item unstruck">To view git stash:</li>
+            <ul>
+              <li class="git-list-item unstruck">git stash list</li>
+            </ul>
+            <li class="git-list-item unstruck">Bring back stashed code:</li>
+            <ul>
+              <li class="git-list-item unstruck">git stash pop</li>
+            </ul>
+          </ol>
+        </div>
+        <div class="list-wrapper">
+          <button type="button" class="reveal-list">Remove Unstaged Changes</button>
+          <ol class="remove-unstaged hide list">
+            <li class="git-list-item unstruck">Remove code that was stashed using the command <i>git stash</i>:</li>
+            <ul>
+              <li class="git-list-item unstruck">git stash drop</li>
+            </ul>
+            <li class="git-list-item unstruck">Remove unstaged code:</li>
+            <ul>
+              <li class="git-list-item unstruck">git restore .</li>
+            </ul>
+            <li class="git-list-item unstruck">Remove untracked files. Check what will be removed before running the
+              command. This is permanent and cannot be
+              undone.</li>
+            <ul>
+              <li class="git-list-item unstruck">git clean -fdn</li>
+            </ul>
+            <ul>
+              <li class="git-list-item unstruck">git clean -fd</li>
+            </ul>
+            <li class="git-list-item unstruck">Remove unstaged edits and untracked files with a single command. This is
+              permanent and cannot be undone so check which files will be affected before running the command.</li>
+            <ul>
+              <li class="git-list-item unstruck">git clean -fdn
+              </li>
+              <li class="git-list-item unstruck">git restore . && git clean -fd
+              </li>
+            </ul>
+          </ol>
+        </div>
+        <div class="list-wrapper">
+          <button type="button" class="reveal-list">Remove Changes from Staging</button>
+          <ol class="remove-unstaged hide list">
+            <li class="git-list-item unstruck">Undo <i>git add</i> to unstage files without deleting code.</li>
+            <ul>
+              <li class="git-list-item unstruck">git restore --staged</li>
+            </ul>
+            <li class="git-list-item unstruck">Remove staged but uncommitted code. This is permanent and cannot be
+              undone.</li>
+            <ul>
+              <li class="git-list-item unstruck">git reset --hard HEAD</li>
+            </ul>
+          </ol>
+        </div>
+        <div class="list-wrapper">
+          <button type="button" class="reveal-list">Remove Committed Code</button>
+          <ol class="unwanted-code hide list">
+            <li class="git-list-item unstruck">If you're working on a topic branch, you can add and commit the changes,
+              switch to the main branch without merging, and then delete the topic branch. 😄</li>
+            <li class="git-list-item unstruck">If you need to remove one or more commits, you can use git reset. Start
+              by listing the commits so you can see the commit hash. Then reset the HEAD to the last commit you want to
+              keep.</li>
+            <ul>
+              <li class="git-list-item unstruck">git log -3</li>
+              <li class="git-list-item unstruck">git reset --hard <i>commit hash you want to keep</i></li>
+              <li class="git-list-item unstruck">git push origin <i>my-branch-name</i> --force</li>
+              <li class="git-list-item unstruck">Be very careful with git reset and git push --force. These commands
+                will permanently remove code from the
+                branch history. 😰 For safety, consider creating a backup branch before using these commands.</li>
             </ul>
           </ol>
         </div>
