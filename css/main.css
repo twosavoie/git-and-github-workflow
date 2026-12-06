@@ -154,10 +154,12 @@ a {
   color: var(--text-color);
   font-size: 1.25rem;
   line-height: 2;
+  text-decoration: none;
 }
 
 a:hover {
   color: var(--accent-color);
+  text-decoration: underline;
 }
 
 button {
