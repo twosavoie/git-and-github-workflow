@@ -177,6 +177,7 @@ button:hover {
   cursor: pointer;
   border: 2px solid var(--hover-color);
   transition: 0.3s;
+  text-decoration: underline;
 }
 
 h1 {
@@ -432,11 +433,11 @@ footer p {
   }
 
   a[href]::after {
-    content: " ("attr(href) ")";
+    content: " (" attr(href) ")";
   }
 
   abbr[title]::after {
-    content: " ("attr(title) ")";
+    content: " (" attr(title) ")";
   }
 
   /*
